@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>이음 스쿨 | 샘플 출석 연습</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f7fc;color:#172c49;font:1rem/1.55 system-ui,sans-serif}main{max-width:690px;margin:auto;padding:22px 14px 40px}h1,h2,p{margin:.45em 0}h1{font-size:clamp(1.6rem,6vw,2.2rem)}h2{font-size:1.23rem}a{color:#174d92}section{background:white;border:1px solid #d8e4f2;border-radius:14px;margin:16px 0;padding:clamp(12px,4vw,22px)}.notice{background:#e9f3ff;border-radius:10px;padding:12px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}label{font-weight:600}button,select,input{max-width:100%;font:inherit}button,select{background:#fff;border:1px solid #9bb6d6;color:#173c6b;border-radius:7px;padding:8px;min-height:42px}button:enabled{cursor:pointer}button.primary{background:#22579a;color:#fff;border-color:#22579a;font-weight:650}button:disabled{opacity:.55}button:focus-visible,select:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #4073c7;outline-offset:2px}.student{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #edf2fb}#feedback{font-weight:650;min-height:1.5em}#feedback[data-error="true"]{color:#9b231a}.preview{border-left:4px solid #305b9e;padding-left:12px;margin-top:12px}input[type="file"]{display:block;margin:6px 0}.subtle{color:#435975} [hidden]{display:none!important}
+</style></head><body><main>
+<a href="./local_setup.html">← 샘플 체험 안내</a>
+<h1>교회학교 출석 연습</h1>
+<p class="notice"><strong>샘플 체험</strong> · 실제 학생·교사·교회 정보는 입력하지 마세요. 아래의 가상 학생만 사용합니다.</p>
+<section aria-labelledby="attendance"><h2 id="attendance">1. 출석 기록</h2><div class="row"><label for="week">기록할 주</label><select id="week"><option value="0">1주차</option><option value="1">2주차</option></select></div>
+<div id="students"></div><div class="row"><button type="button" id="save" class="primary">이 주 출석 저장</button><span id="count" class="subtle"></span></div></section>
+<section aria-labelledby="backup"><h2 id="backup">2. 백업과 복원</h2><p>이 브라우저에 저장된 가상 출석만 백업합니다. 다른 기기나 교회와는 공유하지 않습니다.</p><div class="row"><button type="button" id="export">샘플 백업 저장</button></div>
+<label for="import">샘플 백업 선택 (.json)</label><input type="file" id="import" accept=".json,application/json" aria-describedby="import-help"><p class="subtle" id="import-help">이 체험에서 저장한 샘플 백업만 선택하세요. 업로드되지 않습니다.</p>
+<div class="preview" id="preview" hidden><p id="restore-summary"></p><div class="row"><button type="button" id="apply" class="primary">샘플 기록 복원</button><button type="button" id="cancel">복원 취소</button></div></div></section>
+<p role="status" id="feedback"></p><noscript>이 화면을 사용하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript></main>
+<script src="./static/sample-attendance.js" defer></script></body></html>
